@@ -1,0 +1,66 @@
+# Rust quality ratchet (backbone-framework scripts/rust-gate.py).
+# Each count may only go down; lower it in the change that removes the findings.
+options=per-folder
+fmt_files=12
+clippy_errors=0
+clippy_warnings=40
+clippy_pedantic=308
+unwrap_expect=14
+# Per folder and lint: <folder>\t<lint>\t<count>. Rows named generated:<folder> count
+# generated files; fix those in the generator and regenerate, never by hand.
+src	clippy::doc_markdown	2
+src	clippy::missing_errors_doc	7
+src	clippy::must_use_candidate	7
+src	clippy::needless_borrow	1
+src	clippy::needless_raw_string_hashes	1
+src	clippy::redundant_closure_for_method_calls	1
+src	clippy::uninlined_format_args	3
+src	clippy::wildcard_imports	1
+src	gate::rustfmt	3
+src/commands	clippy::allow_attributes_without_reason	4
+src/commands	clippy::assign_op_pattern	1
+src/commands	clippy::cast_possible_truncation	3
+src/commands	clippy::collapsible_if	1
+src/commands	clippy::doc_markdown	15
+src/commands	clippy::expect_used	2
+src/commands	clippy::explicit_iter_loop	1
+src/commands	clippy::fn_params_excessive_bools	5
+src/commands	clippy::format_push_string	6
+src/commands	clippy::if_not_else	1
+src/commands	clippy::let_underscore_must_use	1
+src/commands	clippy::manual_is_multiple_of	1
+src/commands	clippy::manual_pattern_char_comparison	2
+src/commands	clippy::manual_range_contains	3
+src/commands	clippy::manual_string_new	1
+src/commands	clippy::manual_strip	4
+src/commands	clippy::map_unwrap_or	3
+src/commands	clippy::match_same_arms	3
+src/commands	clippy::missing_errors_doc	26
+src/commands	clippy::missing_panics_doc	1
+src/commands	clippy::must_use_candidate	12
+src/commands	clippy::needless_borrows_for_generic_args	3
+src/commands	clippy::needless_pass_by_value	1
+src/commands	clippy::needless_question_mark	1
+src/commands	clippy::needless_raw_string_hashes	4
+src/commands	clippy::nonminimal_bool	2
+src/commands	clippy::redundant_closure_for_method_calls	6
+src/commands	clippy::return_self_not_must_use	1
+src/commands	clippy::semicolon_if_nothing_returned	1
+src/commands	clippy::single_char_add_str	3
+src/commands	clippy::single_char_pattern	1
+src/commands	clippy::single_match	1
+src/commands	clippy::struct_excessive_bools	1
+src/commands	clippy::too_many_arguments	1
+src/commands	clippy::too_many_lines	7
+src/commands	clippy::uninlined_format_args	132
+src/commands	clippy::unnecessary_debug_formatting	6
+src/commands	clippy::unnecessary_map_or	3
+src/commands	clippy::unnecessary_unwrap	6
+src/commands	clippy::unnecessary_wraps	2
+src/commands	clippy::unused_async	35
+src/commands	clippy::unwrap_used	12
+src/commands	clippy::useless_vec	1
+src/commands	clippy::wildcard_imports	10
+src/commands	clippy::write_literal	1
+src/commands	gate::rustfmt	9
+src/commands	unused_imports	2
